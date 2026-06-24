@@ -1,0 +1,61 @@
+/* Playful, bright accents */
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card {
+    border-radius: 12px;
+    border: none;
+    transition: transform 0.1s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn {
+    border-radius: 20px;
+}
+
+.btn-primary {
+    background-color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.btn-primary:hover {
+    background-color: #ee5a5a;
+    border-color: #ee5a5a;
+}
+
+.btn-success {
+    background-color: #51cf66;
+    border-color: #51cf66;
+}
+
+.btn-outline-primary {
+    color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.card-header.bg-success {
+    background-color: #51cf66 !important;
+}
+
+.list-group-item {
+    border-radius: 8px !important;
+    margin-bottom: 4px;
+}
+
+.alert {
+    border-radius: 12px;
+}
